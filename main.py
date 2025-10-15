@@ -1,7 +1,10 @@
 import os
+import asyncio
 
 from dotenv import load_dotenv
-from ai_agents import hello_world
+
+# from ai_agents import hello_world
+from ai_agents import school_tutors
 
 load_dotenv()
 
@@ -12,7 +15,8 @@ if not api_key:
 
 
 def main():
-    print(hello_world.hello_agent())
+    # print(hello_world.hello_agent()) # first test agent
+    asyncio.run(school_tutors.tutor_agent())  # School tutors agents
 
 
 if __name__ == "__main__":
@@ -20,3 +24,4 @@ if __name__ == "__main__":
 
 ## ORDER OF AGENTS ##
 # 1. from ai_agents import hello_world
+# 2. from ai_agents import school_tutors
